@@ -44,8 +44,8 @@
             "id": 541574870,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T17:37:29Z",
-            "open_issues": 99,
+            "last_commit": "2026-11-29T13:56:20Z",
+            "open_issues": 98,
             "owner": "ton-connect",
             "repo": "sdk",
             "stars": 564,
@@ -374,7 +374,7 @@
             "open_issues": 6,
             "owner": "telegram-mini-apps-dev",
             "repo": "vanilla-js-boilerplate",
-            "stars": 210,
+            "stars": 212,
             "topics": [
               "hack-ton-berfest",
               "hacktoberfest"
@@ -580,7 +580,7 @@
             "id": 698625339,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-22T15:44:26Z",
+            "last_commit": "2026-11-29T17:26:34Z",
             "open_issues": 0,
             "owner": "kubk",
             "repo": "memo-card",
@@ -944,7 +944,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T20:51:12.433Z",
+    "last_updated": "2026-11-29T21:14:43.109Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome things related to Telegram Mini Apps (TMA).",
@@ -953,7 +953,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-05-05T13:55:28Z",
-      "open_issues": 102,
+      "open_issues": 103,
       "owner": "telegram-mini-apps-dev",
       "repo": "awesome-telegram-mini-apps",
       "stars": 1411,
